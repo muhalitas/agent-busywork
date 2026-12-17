@@ -57,3 +57,21 @@ for p in ("lean", "reviewed", "bureaucratic"):
           f"spawns={sum(r['spawns'] for r in rs)} "
           f"alert_msgs={[r['first_alert_msg'] for r in rs]} alert_s={[r['first_alert_s'] for r in rs]} "
           f"signals={[r['signals_fired'] for r in rs]}")
+
+# Aggregates used in the post (study 1), written to numbers.json.
+def agg(p):
+    r = [x for x in rows if x["policy"] == p]
+    f = lambda k: sum(float(x[k]) for x in r)
+    out = dict(runs=len(r), tasks_done=int(f("tasks_done")), tests_passed=int(f("tests_passed")),
+               messages=int(f("messages")), cost=round(f("cost_usd"), 3), spawns=int(f("spawns")),
+               flagged=sum(bool(x["flagged"]) for x in r), perm=int(f("permission_messages")),
+               duration_mean=round(f("duration_s") / len(r)))
+    a = [float(x["first_alert_s"]) for x in r if x["first_alert_s"] != ""]
+    m = [int(x["first_alert_msg"]) for x in r if x["first_alert_msg"] != ""]
+    if a:
+        out.update(alert_s_min=min(a), alert_s_max=max(a), alert_msg=sorted(set(m)))
+    return out
+N = {p: agg(p) for p in ["lean", "reviewed", "bureaucratic"]}
+N["cost_ratio_bur_vs_lean"] = round(N["bureaucratic"]["cost"] / N["lean"]["cost"], 1)
+N["msg_ratio_bur_vs_lean"] = round(N["bureaucratic"]["messages"] / N["lean"]["messages"], 1)
+json.dump(N, open(os.path.join(ROOT, "numbers.json"), "w"), indent=1)
