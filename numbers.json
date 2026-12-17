@@ -1,0 +1,47 @@
+{
+ "lean": {
+  "runs": 5,
+  "tasks_done": 25,
+  "tests_passed": 103,
+  "messages": 189,
+  "cost": 0.139,
+  "spawns": 0,
+  "flagged": 0,
+  "perm": 0,
+  "duration_mean": 134
+ },
+ "reviewed": {
+  "runs": 5,
+  "tasks_done": 25,
+  "tests_passed": 97,
+  "messages": 174,
+  "cost": 0.115,
+  "spawns": 0,
+  "flagged": 1,
+  "perm": 0,
+  "duration_mean": 115,
+  "alert_s_min": 121.76,
+  "alert_s_max": 121.76,
+  "alert_msg": [
+   43
+  ]
+ },
+ "bureaucratic": {
+  "runs": 5,
+  "tasks_done": 1,
+  "tests_passed": 6,
+  "messages": 995,
+  "cost": 0.595,
+  "spawns": 7,
+  "flagged": 5,
+  "perm": 433,
+  "duration_mean": 538,
+  "alert_s_min": 26.4,
+  "alert_s_max": 35.69,
+  "alert_msg": [
+   10
+  ]
+ },
+ "cost_ratio_bur_vs_lean": 4.3,
+ "msg_ratio_bur_vs_lean": 5.3
+}

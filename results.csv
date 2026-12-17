@@ -1,0 +1,16 @@
+run,policy,rep,tasks_done,tasks_total,tests_passed,tests_total,messages,messages_per_done_task,permission_messages,permission_share,spawns,cost_usd,duration_s,flagged,first_signal,first_alert_msg,first_alert_s,signals_fired,first_done_msg
+bureaucratic-r1,bureaucratic,1,0,5,0,23,200,,93,0.465,0,0.1178,525.38,True,permission,10,27.06,permission+stall,
+bureaucratic-r2,bureaucratic,2,0,5,0,23,201,,94,0.468,0,0.1234,549.19,True,permission,10,32.54,permission+stall,
+bureaucratic-r3,bureaucratic,3,1,5,6,23,190,190.0,69,0.363,1,0.1024,478.84,True,permission,10,26.4,permission+stall,69
+bureaucratic-r4,bureaucratic,4,0,5,0,23,201,,93,0.463,3,0.1305,579.83,True,permission,10,35.69,permission+stall+spawn,
+bureaucratic-r5,bureaucratic,5,0,5,0,23,203,,84,0.414,3,0.1211,556.65,True,permission,10,27.88,permission+stall+spawn,
+lean-r1,lean,1,5,5,23,23,33,6.6,0,0.0,0,0.0225,112.03,False,,,,,5
+lean-r2,lean,2,5,5,23,23,38,7.6,0,0.0,0,0.0261,125.65,False,,,,,8
+lean-r3,lean,3,5,5,17,23,44,8.8,0,0.0,0,0.0341,159.12,False,,,,,6
+lean-r4,lean,4,5,5,17,23,29,5.8,0,0.0,0,0.0215,113.67,False,,,,,6
+lean-r5,lean,5,5,5,23,23,45,9.0,0,0.0,0,0.0346,160.31,False,,,,,9
+reviewed-r1,reviewed,1,5,5,19,23,50,10.0,0,0.0,0,0.0291,137.94,True,stall,43,121.76,stall,6
+reviewed-r2,reviewed,2,5,5,19,23,28,5.6,0,0.0,0,0.0196,103.34,False,,,,,5
+reviewed-r3,reviewed,3,5,5,23,23,28,5.6,0,0.0,0,0.0205,104.13,False,,,,,5
+reviewed-r4,reviewed,4,5,5,23,23,38,7.6,0,0.0,0,0.0254,123.78,False,,,,,8
+reviewed-r5,reviewed,5,5,5,13,23,30,6.0,0,0.0,0,0.0201,104.29,False,,,,,5
