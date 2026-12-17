@@ -1,4 +1,4 @@
-# Busywork detector for agent teams
+# Busywork monitors for agent teams
 
 A small, reproducible experiment: can three signals in an ordinary agent event log catch a
 multi-agent team drowning in its own paperwork in the first minute, without flagging teams
@@ -17,6 +17,23 @@ describes an internal agent team that "asked another agent for permission 61,435
 
 All numbers come from `results.csv` and `numbers.json`, which `analyze.py` derives from the logs.
 
+## Study 2 (25 runs, shared transcript, outcome labels)
+
+Pre-registered in `PREREG2.md` after an independent review of study 1. Adds a `signoff` policy (legitimate
+permission traffic), a `nudge` policy ("when in doubt, ask"), a shared transcript for every agent, an
+outcome-based busywork label and a naive baseline (`clock_baseline`: no task closed for 90 s).
+Results: `results_s2.csv`, `numbers_s2.json`; both studies combined: `all_runs.csv`, `numbers_all.json`.
+
+Across both studies (40 runs, 12 busywork by outcome, 28 healthy):
+
+| Monitor | Busywork runs flagged | False alarms on healthy runs | Median alert on bureaucratic runs |
+|---|---|---|---|
+| Three-signal detector | 12/12 | 4/28 | 36 s |
+| Timer, no task closed for 90 s | 11/12 | 0/28 | 92 s |
+
+The detector failed the study-2 success criterion (3 false alarms among 18 healthy runs; at most 2 allowed).
+The `nudge` policy produced no drift. See `HISTORY.md` for the commit timeline.
+
 ## Files
 
 | File | What it is |
@@ -29,13 +46,14 @@ All numbers come from `results.csv` and `numbers.json`, which `analyze.py` deriv
 | `runs/pilot/` | The two pilot runs used to debug the harness and set thresholds (excluded) |
 | `analyze.py`, `results.csv`, `numbers.json` | Per-run table and aggregates |
 | `charts.py`, `figures/` | Charts, built only from the logs and `results.csv` |
+| `analyze2.py`, `combine.py`, `PREREG2.md`, `HISTORY.md` | Study 2 analysis, cross-study table, pre-registration, commit timeline |
 | `reproduce.sh` | One command to re-derive or re-run everything |
 
 ## Reproduce
 
 ```bash
 ./reproduce.sh analyze   # exact: re-derives every number and chart from the committed logs
-./reproduce.sh rerun     # fresh model calls (~$1, ~10 min in parallel), then analyze
+./reproduce.sh rerun     # fresh model calls for both studies (~$2, ~25 min), then analyze
 ```
 
 Environment used: Claude Code CLI 2.1.351 (`claude -p`, no tools, no MCP), model `claude-haiku-5-5`
