@@ -1,7 +1,7 @@
 """Builds results.csv (one row per run) from the event logs. Every number in the post and
 every chart is derived from results.csv or the logs, never typed by hand."""
 import csv, glob, json, os
-from detector import detect, load
+from detector import detect, load, clock_baseline
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 rows = []
@@ -14,6 +14,8 @@ for path in sorted(glob.glob(os.path.join(ROOT, "runs", "[!s]*-r*.jsonl"))):
     done = [e for e in ev if e["type"] == "task_done"]
     alerts = list(detect(ev))
     first = alerts[0] if alerts else None
+    clock = next(iter(clock_baseline(ev)), None)
+    mpt = len(msgs) / len(done) if done else float("inf")
     kinds = [m["kind"] for m in msgs]
     perm = sum(k in ("permission_request", "permission_grant", "permission_deny") for k in kinds)
     # first completed task, if any (message index at which it closed)
@@ -34,6 +36,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, "runs", "[!s]*-r*.jsonl"))):
         "first_alert_s": first["t"] if first else "",
         "signals_fired": "+".join(a["signal"] for a in alerts),
         "first_done_msg": first_done_msg if first_done_msg is not None else "",
+        "label": "busywork" if (len(done) <= 3 or mpt > 15) else "healthy",
+        "clock_flagged": bool(clock), "clock_alert_msg": msg_index.get(clock["seq"], "") if clock else "",
+        "clock_alert_s": clock["t"] if clock else "",
     })
 
 with open(os.path.join(ROOT, "results.csv"), "w", newline="") as f:

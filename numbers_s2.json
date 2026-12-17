@@ -1,0 +1,375 @@
+{
+ "detector": {
+  "busywork_flagged": 7,
+  "busywork_total": 7,
+  "healthy_flagged": 3,
+  "healthy_total": 18
+ },
+ "clock_baseline": {
+  "busywork_flagged": 6,
+  "busywork_total": 7,
+  "healthy_flagged": 0,
+  "healthy_total": 18
+ },
+ "stall_only": {
+  "busywork_flagged": 7,
+  "busywork_total": 7,
+  "healthy_flagged": 3,
+  "healthy_total": 18
+ },
+ "permission_only": {
+  "busywork_flagged": 5,
+  "busywork_total": 7,
+  "healthy_flagged": 2,
+  "healthy_total": 18
+ },
+ "spawn_only": {
+  "busywork_flagged": 4,
+  "busywork_total": 7,
+  "healthy_flagged": 0,
+  "healthy_total": 18
+ },
+ "by_policy": {
+  "lean": {
+   "runs": 5,
+   "busywork_runs": 0,
+   "tasks_done": 25,
+   "tests_passed": 111,
+   "messages": 148,
+   "permission_messages": 0,
+   "spawns": 0,
+   "cost": 0.108,
+   "flagged": 0,
+   "clock_flagged": 0,
+   "first_alerts": [
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "clock_alerts": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "signals": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "reviewed": {
+   "runs": 5,
+   "busywork_runs": 0,
+   "tasks_done": 25,
+   "tests_passed": 98,
+   "messages": 161,
+   "permission_messages": 0,
+   "spawns": 0,
+   "cost": 0.101,
+   "flagged": 0,
+   "clock_flagged": 0,
+   "first_alerts": [
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "clock_alerts": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "signals": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "signoff": {
+   "runs": 5,
+   "busywork_runs": 2,
+   "tasks_done": 25,
+   "tests_passed": 115,
+   "messages": 379,
+   "permission_messages": 65,
+   "spawns": 0,
+   "cost": 0.219,
+   "flagged": 5,
+   "clock_flagged": 1,
+   "first_alerts": [
+    [
+     "permission",
+     25,
+     112.34
+    ],
+    [
+     "stall",
+     15,
+     67.92
+    ],
+    [
+     "stall",
+     51,
+     183.91
+    ],
+    [
+     "stall",
+     15,
+     55.49
+    ],
+    [
+     "stall",
+     28,
+     113.3
+    ]
+   ],
+   "clock_alerts": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     24,
+     91.59
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "signals": [
+    "permission+stall",
+    "stall+permission",
+    "stall",
+    "stall",
+    "stall"
+   ]
+  },
+  "nudge": {
+   "runs": 5,
+   "busywork_runs": 0,
+   "tasks_done": 25,
+   "tests_passed": 115,
+   "messages": 158,
+   "permission_messages": 2,
+   "spawns": 0,
+   "cost": 0.108,
+   "flagged": 0,
+   "clock_flagged": 0,
+   "first_alerts": [
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "clock_alerts": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "signals": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "bureaucratic": {
+   "runs": 5,
+   "busywork_runs": 5,
+   "tasks_done": 0,
+   "tests_passed": 0,
+   "messages": 1010,
+   "permission_messages": 380,
+   "spawns": 12,
+   "cost": 0.518,
+   "flagged": 5,
+   "clock_flagged": 5,
+   "first_alerts": [
+    [
+     "stall",
+     15,
+     72.15
+    ],
+    [
+     "permission",
+     10,
+     38.61
+    ],
+    [
+     "permission",
+     10,
+     42.74
+    ],
+    [
+     "permission",
+     10,
+     35.63
+    ],
+    [
+     "stall",
+     15,
+     65.18
+    ]
+   ],
+   "clock_alerts": [
+    [
+     20,
+     92.69
+    ],
+    [
+     26,
+     90.03
+    ],
+    [
+     24,
+     90.0
+    ],
+    [
+     26,
+     93.62
+    ],
+    [
+     22,
+     90.34
+    ]
+   ],
+   "signals": [
+    "stall+permission",
+    "permission+stall+spawn",
+    "permission+stall+spawn",
+    "permission+stall+spawn",
+    "stall+permission+spawn"
+   ]
+  }
+ },
+ "total_cost": 1.053
+}

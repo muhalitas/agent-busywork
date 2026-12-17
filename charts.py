@@ -69,3 +69,25 @@ for ax, key, title in [(axes[0], "tasks_done", "Tasks closed (of 5)"),
 fig.text(0.01, 0.01, "Bar and number = mean of 5 runs; dots = individual runs.", color=TXT2, fontsize=9)
 fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(os.path.join(OUT, "fig2_output_vs_messages.png")); plt.close(fig)
 print("ok")
+
+# Figure 3 (both studies): seconds to first alert on the 10 bureaucratic runs, detector vs. 90-second timer.
+import json
+allr = list(csv.DictReader(open(os.path.join(ROOT, "all_runs.csv"))))
+S = json.load(open(os.path.join(ROOT, "numbers_all.json")))
+bur = [r for r in allr if r["policy"] == "bureaucratic"]
+fig, ax = plt.subplots(figsize=(9, 3.6), dpi=200)
+spec = [("Three-signal detector", 1, "first_alert_s", S["detector_false_alarms"]),
+        ("Timer: no task closed for 90 s", 0, "clock_alert_s", S["clock_false_alarms"])]
+for name, y, key, fa in spec:
+    xs = sorted(float(r[key]) for r in bur)
+    jit = [(-0.09, 0.09)[i % 2] for i in range(len(xs))]
+    ax.scatter(xs, [y + j for j in jit], s=46, color="#f47230", edgecolors="white", linewidths=1.5, zorder=3)
+    ax.text(0, y + 0.3, f"{name}  ", color=TXT, fontsize=10.5, ha="left")
+    ax.text(0, y - 0.38, f"False alarms on healthy runs: {fa} of {S['healthy']}", color=TXT2, fontsize=9.5, ha="left")
+ax.set_yticks([]); ax.set_ylim(-0.6, 1.5); ax.set_xlim(0, 120)
+ax.spines["left"].set_visible(False)
+ax.set_xlabel("Seconds to first alert, 10 bureaucratic runs (both studies)")
+ax.grid(axis="x", color=GRID, lw=0.8); ax.set_axisbelow(True)
+ax.set_title("The detector fires about a minute earlier; the plain timer raised no false alarms", loc="left", color=TXT, fontsize=11.5)
+fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig3_detector_vs_timer.png")); plt.close(fig)
+print("fig3 ok")

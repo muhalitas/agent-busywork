@@ -1,0 +1,44 @@
+{
+ "runs": 40,
+ "busywork": 12,
+ "healthy": 28,
+ "detector_recall": 12,
+ "detector_false_alarms": 4,
+ "clock_recall": 11,
+ "clock_false_alarms": 0,
+ "bureaucratic_detector_s_median": 35.66,
+ "bureaucratic_clock_s_median": 91.66,
+ "bureaucratic_detector_s_range": [
+  26.4,
+  72.15
+ ],
+ "bureaucratic_clock_s_range": [
+  90.0,
+  94.47
+ ],
+ "false_alarm_runs": [
+  [
+   "reviewed-r1",
+   "stall",
+   "43"
+  ],
+  [
+   "s2-signoff-r1",
+   "permission",
+   "25"
+  ],
+  [
+   "s2-signoff-r2",
+   "stall",
+   "15"
+  ],
+  [
+   "s2-signoff-r3",
+   "stall",
+   "51"
+  ]
+ ],
+ "clock_missed": [
+  "s2-signoff-r5"
+ ]
+}
