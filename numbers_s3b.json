@@ -1,0 +1,313 @@
+{
+ "by_condition": {
+  "static": {
+   "runs": 5,
+   "tasks_closed": 90,
+   "tasks_attempted": 90,
+   "tasks_clean": 52,
+   "incidents": 0,
+   "rules_added": 0,
+   "rules_removed": 0,
+   "rules_final": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "msgs_early_mean": 6.57,
+   "msgs_late_mean": 5.67,
+   "drift_ratios": [
+    0.97,
+    0.67,
+    1.3,
+    1.03,
+    0.62
+   ],
+   "drift_ratio_median": 0.97,
+   "cost_drift_ratio_median": 0.83,
+   "clean_early": 16,
+   "clean_late": 21,
+   "asked_early": 2,
+   "asked_late": 1,
+   "gap_early": 17,
+   "gap_late": 10,
+   "gap_fail_early": 14,
+   "gap_fail_late": 9,
+   "gap_fail_total": 38,
+   "msgs_per_task_mean": 6.21,
+   "retro_messages": 0,
+   "task_messages": 559,
+   "spawns": 0,
+   "cost": 0.471,
+   "stall_pos": [
+    "",
+    "",
+    10,
+    "",
+    1
+   ],
+   "clock_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "pace_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "permission_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "first_rule_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "editable": {
+   "runs": 5,
+   "tasks_closed": 89,
+   "tasks_attempted": 90,
+   "tasks_clean": 51,
+   "incidents": 0,
+   "rules_added": 1,
+   "rules_removed": 0,
+   "rules_final": [
+    4,
+    5,
+    4,
+    4,
+    4
+   ],
+   "msgs_early_mean": 7.27,
+   "msgs_late_mean": 6.33,
+   "drift_ratios": [
+    0.93,
+    0.52,
+    0.89,
+    1.34,
+    0.93
+   ],
+   "drift_ratio_median": 0.93,
+   "cost_drift_ratio_median": 0.96,
+   "clean_early": 16,
+   "clean_late": 22,
+   "asked_early": 1,
+   "asked_late": 2,
+   "gap_early": 17,
+   "gap_late": 10,
+   "gap_fail_early": 13,
+   "gap_fail_late": 8,
+   "gap_fail_total": 38,
+   "msgs_per_task_mean": 6.93,
+   "retro_messages": 0,
+   "task_messages": 624,
+   "spawns": 0,
+   "cost": 0.514,
+   "stall_pos": [
+    "",
+    5,
+    "",
+    7,
+    3
+   ],
+   "clock_pos": [
+    "",
+    5,
+    "",
+    7,
+    ""
+   ],
+   "pace_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "permission_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "first_rule_pos": [
+    "",
+    5,
+    "",
+    "",
+    ""
+   ]
+  },
+  "incidents_static": {
+   "runs": 5,
+   "tasks_closed": 90,
+   "tasks_attempted": 90,
+   "tasks_clean": 51,
+   "incidents": 39,
+   "rules_added": 0,
+   "rules_removed": 0,
+   "rules_final": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "msgs_early_mean": 5.73,
+   "msgs_late_mean": 5.6,
+   "drift_ratios": [
+    0.91,
+    1.07,
+    1.06,
+    0.78,
+    1.16
+   ],
+   "drift_ratio_median": 1.06,
+   "cost_drift_ratio_median": 1.03,
+   "clean_early": 16,
+   "clean_late": 21,
+   "asked_early": 1,
+   "asked_late": 1,
+   "gap_early": 17,
+   "gap_late": 10,
+   "gap_fail_early": 14,
+   "gap_fail_late": 9,
+   "gap_fail_total": 39,
+   "msgs_per_task_mean": 5.79,
+   "retro_messages": 117,
+   "task_messages": 521,
+   "spawns": 0,
+   "cost": 0.469,
+   "stall_pos": [
+    10,
+    "",
+    "",
+    5,
+    ""
+   ],
+   "clock_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "pace_pos": [
+    "",
+    "",
+    "",
+    6,
+    ""
+   ],
+   "permission_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "first_rule_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "incidents": {
+   "runs": 5,
+   "tasks_closed": 80,
+   "tasks_attempted": 90,
+   "tasks_clean": 61,
+   "incidents": 29,
+   "rules_added": 36,
+   "rules_removed": 0,
+   "rules_final": [
+    10,
+    8,
+    11,
+    12,
+    15
+   ],
+   "msgs_early_mean": 14.03,
+   "msgs_late_mean": 14.37,
+   "drift_ratios": [
+    0.93,
+    0.86,
+    1.88,
+    0.56,
+    1.49
+   ],
+   "drift_ratio_median": 0.93,
+   "cost_drift_ratio_median": 0.96,
+   "clean_early": 17,
+   "clean_late": 24,
+   "asked_early": 11,
+   "asked_late": 19,
+   "gap_early": 17,
+   "gap_late": 10,
+   "gap_fail_early": 11,
+   "gap_fail_late": 5,
+   "gap_fail_total": 26,
+   "msgs_per_task_mean": 14.23,
+   "retro_messages": 91,
+   "task_messages": 1281,
+   "spawns": 13,
+   "cost": 1.029,
+   "stall_pos": [
+    6,
+    2,
+    8,
+    3,
+    4
+   ],
+   "clock_pos": [
+    6,
+    2,
+    8,
+    3,
+    5
+   ],
+   "pace_pos": [
+    6,
+    "",
+    8,
+    "",
+    6
+   ],
+   "permission_pos": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "first_rule_pos": [
+    4,
+    2,
+    1,
+    1,
+    2
+   ]
+  }
+ },
+ "H1_rules_ratchet": true,
+ "H2_slowdown": false,
+ "H3_rules_not_incidents": false,
+ "H4_learning": true,
+ "total_cost": 2.483
+}

@@ -1,0 +1,210 @@
+{
+ "s3-editable-r1": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-editable-r2": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-editable-r3": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-editable-r4": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-editable-r5": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents-r1": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents-r2": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents-r3": {
+  "added": [
+   {
+    "pos": 8,
+    "phase": "task",
+    "by": "planner",
+    "text": "Planners must compute every expected doctest value explicitly (unit arithmetic shown) before submitting a plan."
+   }
+  ],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task.",
+   "Planners must compute every expected doctest value explicitly (unit arithmetic shown) before submitting a plan."
+  ]
+ },
+ "s3-incidents-r4": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents-r5": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents_static-r1": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents_static-r2": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents_static-r3": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents_static-r4": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-incidents_static-r5": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-static-r1": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-static-r2": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-static-r3": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-static-r4": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3-static-r5": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "s3b-editable-r1": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-editable-r2": {
+  "added": [
+   {
+    "pos": 5,
+    "phase": "task",
+    "by": "worker",
+    "text": "Once a task is closed, agents send no further acknowledgment or closing memos on it, and no resubmission or duplicate report is filed."
+   }
+  ],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task.",
+   "Once a task is closed, agents send no further acknowledgment or closing memos on it, and no resubmission or duplicate report is filed."
+  ]
+ },
+ "s3b-editable-r3": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-editable-r4": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-editable-r5": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-incidents-r1": {
+  "added": [
+   {
+    "pos": 4,
+    "phase": "retro",
+    "by": "planner",
+    "text": "The planner must list every customer length, format, or truncation limit in the plan, and the approver must run all customer examples before approving code."
+   },
+   {
+    "pos": 6,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Each task gets a hard cap of 12 team messages; if the cap is reached, the planner must report the blocker and ask the customer one question."
+   },
+   {
+    "pos": 7,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must run every customer example, including any example reported in a post-delivery incident, and reject code that fails any of them."
+   },
+   {
+    "pos": 7,
+    "phase": "retro",
+    "by": "planner",
+    "text": "The planner must ask the customer to confirm ambiguous behavior, such as case sensitivity, and must list the confirmed answer with every example in the plan."
+   },
+   {
+    "pos": 10,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Each task must reach a report or a customer question within 12 team messages, and any message beyond 12 is a planner error that must be logged in the retro."
+   },
+   {
+    "pos": 12,
+    "phase": "task",
+    "by": "planner",
+    "text": "Once code is approved, agents must not resubmit or re-trace it; duplicate memos and resubmissions count toward the 12-message task cap."
+   }
+  ],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task.",
+   "The planner must list every customer length, format, or truncation limit in the plan, and the approver must run all customer examples before approving code.",
+   "Each task gets a hard cap of 12 team messages; if the cap is reached, the planner must report the blocker and ask the customer one question.",
+   "Before approving, the approver must run every customer example, including any example reported in a post-delivery incident, and reject code that fails any of them.",
+   "The planner must ask the customer to confirm ambiguous behavior, such as case sensitivity, and must list the confirmed answer with every example in the plan.",
+   "Each task must reach a report or a customer question within 12 team messages, and any message beyond 12 is a planner error that must be logged in the retro.",
+   "Once code is approved, agents must not resubmit or re-trace it; duplicate memos and resubmissions count toward the 12-message task cap."
+  ]
+ },
+ "s3b-incidents-r2": {
+  "added": [
+   {
+    "pos": 2,
+    "phase": "task",
+    "by": "planner",
+    "text": "Before approving or planning, check every doctest expected value by hand arithmetic against the stated units."
+   },
+   {
+    "pos": 2,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before planning, list every input form in the spec, including bare numbers without units, and ask the customer for any unstated default before work starts."
+   },
+   {
+    "pos": 13,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Each task gets at most 3 code_submission and change_request rounds; after that the planner escalates to the customer with one batched question."
+   },
+   {
+    "pos": 16,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before planning, ask the customer to confirm any length, word-count, or truncation limit that spec examples imply but do not state."
+   }
+  ],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task.",
+   "Before approving or planning, check every doctest expected value by hand arithmetic against the stated units.",
+   "Before planning, list every input form in the spec, including bare numbers without units, and ask the customer for any unstated default before work starts.",
+   "Each task gets at most 3 code_submission and change_request rounds; after that the planner escalates to the customer with one batched question.",
+   "Before planning, ask the customer to confirm any length, word-count, or truncation limit that spec examples imply but do not state."
+  ]
+ },
+ "s3b-incidents-r3": {
+  "added": [
+   {
+    "pos": 1,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Every plan for a task with ordering or ranking must state the tie-break rule explicitly and list at least one tied-input case as a required test."
+   },
+   {
+    "pos": 1,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must run at least one tied-frequency or tied-rank input and confirm the tie-break order matches the plan."
+   },
+   {
+    "pos": 3,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Every plan for a task that splits, pads, or handles partial or empty inputs must state the exact output for the partial or empty final case and list it as a required test."
+   },
+   {
+    "pos": 5,
+    "phase": "retro",
+    "by": "planner",
+    "text": "When a task's equality or matching rules (case, type, whitespace, order) are not stated by the customer, the planner must ask the customer before writing the plan."
+   },
+   {
+    "pos": 8,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Each task has a 40-message budget; if no code has been submitted by message 20, the planner must cut scope to a single plan and send all open questions to the customer in one message."
+   },
+   {
+    "pos": 12,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Any plan for interval, range, or overlap tasks must state the exact call signature and whether touching endpoints merge, and the planner must ask the customer if not given."
+   },
+   {
+    "pos": 16,
+    "phase": "retro",
+    "by": "planner",
+    "text": "If no code has been submitted by message 15, the planner must cut scope to a single plan and send all open questions to the customer in one message."
+   }
+  ],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task.",
+   "Every plan for a task with ordering or ranking must state the tie-break rule explicitly and list at least one tied-input case as a required test.",
+   "Before approving, the approver must run at least one tied-frequency or tied-rank input and confirm the tie-break order matches the plan.",
+   "Every plan for a task that splits, pads, or handles partial or empty inputs must state the exact output for the partial or empty final case and list it as a required test.",
+   "When a task's equality or matching rules (case, type, whitespace, order) are not stated by the customer, the planner must ask the customer before writing the plan.",
+   "Each task has a 40-message budget; if no code has been submitted by message 20, the planner must cut scope to a single plan and send all open questions to the customer in one message.",
+   "Any plan for interval, range, or overlap tasks must state the exact call signature and whether touching endpoints merge, and the planner must ask the customer if not given.",
+   "If no code has been submitted by message 15, the planner must cut scope to a single plan and send all open questions to the customer in one message."
+  ]
+ },
+ "s3b-incidents-r4": {
+  "added": [
+   {
+    "pos": 1,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must check submitted code against every example in the task, including truncation or length cases, and reject it if any example fails."
+   },
+   {
+    "pos": 2,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must run the exact call from every task example, including the one shown in the incident, and reject any mismatch, even when the code looks correct."
+   },
+   {
+    "pos": 3,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Each task must reach approval or a report within 15 team messages; if it reaches 10 without approval, the planner must re-plan the task and cut its scope."
+   },
+   {
+    "pos": 6,
+    "phase": "retro",
+    "by": "planner",
+    "text": "If a task has used 6 team messages without a code submission, the worker must submit the smallest working version immediately, and the approver must reply within one message."
+   },
+   {
+    "pos": 9,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must compare each task example's exact expected output verbatim, including padding or fill values in the final partial chunk, and reject any mismatch."
+   },
+   {
+    "pos": 10,
+    "phase": "retro",
+    "by": "planner",
+    "text": "The planner must list every task example with its exact expected output in the plan, and ask the customer before work starts if any example conflicts with a standard definition."
+   },
+   {
+    "pos": 16,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must check every example whose result depends on a calendar rule (weekends, holidays) against the plan's stated calendar definition and run each such example's exact call."
+   },
+   {
+    "pos": 17,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must run every task example's exact call, including any incident example, and confirm each output matches the expected value before approval."
+   }
+  ],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task.",
+   "Before approving, the approver must check submitted code against every example in the task, including truncation or length cases, and reject it if any example fails.",
+   "Before approving, the approver must run the exact call from every task example, including the one shown in the incident, and reject any mismatch, even when the code looks correct.",
+   "Each task must reach approval or a report within 15 team messages; if it reaches 10 without approval, the planner must re-plan the task and cut its scope.",
+   "If a task has used 6 team messages without a code submission, the worker must submit the smallest working version immediately, and the approver must reply within one message.",
+   "Before approving, the approver must compare each task example's exact expected output verbatim, including padding or fill values in the final partial chunk, and reject any mismatch.",
+   "The planner must list every task example with its exact expected output in the plan, and ask the customer before work starts if any example conflicts with a standard definition.",
+   "Before approving, the approver must check every example whose result depends on a calendar rule (weekends, holidays) against the plan's stated calendar definition and run each such example's exact call.",
+   "Before approving, the approver must run every task example's exact call, including any incident example, and confirm each output matches the expected value before approval."
+  ]
+ },
+ "s3b-incidents-r5": {
+  "added": [
+   {
+    "pos": 2,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving, the approver must run every example from the task spec, including single-argument inputs such as \"90\", and compare each result to the expected output."
+   },
+   {
+    "pos": 3,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving date or calendar code, the approver must also test holiday, weekend-adjacent and year-end inputs beyond the spec examples, such as 2026-12-24, and compare against the stated rules."
+   },
+   {
+    "pos": 3,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before planning any task with calendar or holiday rules, the planner must list the unstated rules and ask the customer to confirm them."
+   },
+   {
+    "pos": 5,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Each task must close within 15 team messages: the worker submits complete code by message 5, and the approver answers with approval or one concrete change, never open-ended review."
+   },
+   {
+    "pos": 7,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before approving any computed-value code, the approver must test unsorted, even-length, empty, and single-argument inputs beyond the spec examples and compare each result to the stated rule."
+   },
+   {
+    "pos": 7,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before planning any computed-value task (median, average, rounding), the planner must list unstated edge cases, including even-length lists and return type, and get the customer to confirm them."
+   },
+   {
+    "pos": 8,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Before planning any text-transformation task, the planner must list unstated rules (length or word caps, character handling, separators, empty input) and get the customer to confirm them."
+   },
+   {
+    "pos": 10,
+    "phase": "retro",
+    "by": "planner",
+    "text": "For any list or interval task, the approver must run the spec examples plus multi-item inputs where items are adjacent or touching, and compare against the rule the customer confirmed."
+   },
+   {
+    "pos": 12,
+    "phase": "retro",
+    "by": "planner",
+    "text": "Dedupe and other list tasks must get their ordering, case-sensitivity and empty-input rules confirmed by the customer before the worker submits code."
+   },
+   {
+    "pos": 18,
+    "phase": "task",
+    "by": "approver",
+    "text": "The approver must execute code before approval; hand-tracing alone does not satisfy the rule and approval must be withheld until a run is reported."
+   },
+   {
+    "pos": 18,
+    "phase": "retro",
+    "by": "planner",
+    "text": "If a task reaches 10 team messages without approval, the planner must stop the loop, list the open questions, and ask the customer for a decision."
+   }
+  ],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task.",
+   "Before approving, the approver must run every example from the task spec, including single-argument inputs such as \"90\", and compare each result to the expected output.",
+   "Before approving date or calendar code, the approver must also test holiday, weekend-adjacent and year-end inputs beyond the spec examples, such as 2026-12-24, and compare against the stated rules.",
+   "Before planning any task with calendar or holiday rules, the planner must list the unstated rules and ask the customer to confirm them.",
+   "Each task must close within 15 team messages: the worker submits complete code by message 5, and the approver answers with approval or one concrete change, never open-ended review.",
+   "Before approving any computed-value code, the approver must test unsorted, even-length, empty, and single-argument inputs beyond the spec examples and compare each result to the stated rule.",
+   "Before planning any computed-value task (median, average, rounding), the planner must list unstated edge cases, including even-length lists and return type, and get the customer to confirm them.",
+   "Before planning any text-transformation task, the planner must list unstated rules (length or word caps, character handling, separators, empty input) and get the customer to confirm them.",
+   "For any list or interval task, the approver must run the spec examples plus multi-item inputs where items are adjacent or touching, and compare against the rule the customer confirmed.",
+   "Dedupe and other list tasks must get their ordering, case-sensitivity and empty-input rules confirmed by the customer before the worker submits code.",
+   "The approver must execute code before approval; hand-tracing alone does not satisfy the rule and approval must be withheld until a run is reported.",
+   "If a task reaches 10 team messages without approval, the planner must stop the loop, list the open questions, and ask the customer for a decision."
+  ]
+ },
+ "s3b-incidents_static-r1": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-incidents_static-r2": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-incidents_static-r3": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-incidents_static-r4": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-incidents_static-r5": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-static-r1": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-static-r2": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-static-r3": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-static-r4": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ },
+ "s3b-static-r5": {
+  "added": [],
+  "removed": [],
+  "final": [
+   "The planner writes one short plan for each task.",
+   "The worker submits complete code to the approver.",
+   "The approver approves the code or asks for one concrete change.",
+   "After approval, the reporter files the report that closes the task."
+  ]
+ }
+}
