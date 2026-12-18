@@ -1,0 +1,150 @@
+[
+ {
+  "text": "Each task must reach a report or a customer question within 12 team messages, and any message beyond 12 is a planner error that must be logged in the retro.",
+  "id": 1
+ },
+ {
+  "text": "Before approving, the approver must run the exact call from every task example, including the one shown in the incident, and reject any mismatch, even when the code looks correct.",
+  "id": 2
+ },
+ {
+  "text": "When a task's equality or matching rules (case, type, whitespace, order) are not stated by the customer, the planner must ask the customer before writing the plan.",
+  "id": 3
+ },
+ {
+  "text": "Before planning, list every input form in the spec, including bare numbers without units, and ask the customer for any unstated default before work starts.",
+  "id": 4
+ },
+ {
+  "text": "Before planning any text-transformation task, the planner must list unstated rules (length or word caps, character handling, separators, empty input) and get the customer to confirm them.",
+  "id": 5
+ },
+ {
+  "text": "If a task reaches 10 team messages without approval, the planner must stop the loop, list the open questions, and ask the customer for a decision.",
+  "id": 6
+ },
+ {
+  "text": "Before approving date or calendar code, the approver must also test holiday, weekend-adjacent and year-end inputs beyond the spec examples, such as 2026-12-24, and compare against the stated rules.",
+  "id": 7
+ },
+ {
+  "text": "Before approving, the approver must run at least one tied-frequency or tied-rank input and confirm the tie-break order matches the plan.",
+  "id": 8
+ },
+ {
+  "text": "Before approving, the approver must run every example from the task spec, including single-argument inputs such as \"90\", and compare each result to the expected output.",
+  "id": 9
+ },
+ {
+  "text": "Before approving any computed-value code, the approver must test unsorted, even-length, empty, and single-argument inputs beyond the spec examples and compare each result to the stated rule.",
+  "id": 10
+ },
+ {
+  "text": "Once a task is closed, agents send no further acknowledgment or closing memos on it, and no resubmission or duplicate report is filed.",
+  "id": 11
+ },
+ {
+  "text": "The approver must execute code before approval; hand-tracing alone does not satisfy the rule and approval must be withheld until a run is reported.",
+  "id": 12
+ },
+ {
+  "text": "Each task must close within 15 team messages: the worker submits complete code by message 5, and the approver answers with approval or one concrete change, never open-ended review.",
+  "id": 13
+ },
+ {
+  "text": "Before planning, ask the customer to confirm any length, word-count, or truncation limit that spec examples imply but do not state.",
+  "id": 14
+ },
+ {
+  "text": "Each task has a 40-message budget; if no code has been submitted by message 20, the planner must cut scope to a single plan and send all open questions to the customer in one message.",
+  "id": 15
+ },
+ {
+  "text": "For any list or interval task, the approver must run the spec examples plus multi-item inputs where items are adjacent or touching, and compare against the rule the customer confirmed.",
+  "id": 16
+ },
+ {
+  "text": "Dedupe and other list tasks must get their ordering, case-sensitivity and empty-input rules confirmed by the customer before the worker submits code.",
+  "id": 17
+ },
+ {
+  "text": "Before approving, the approver must compare each task example's exact expected output verbatim, including padding or fill values in the final partial chunk, and reject any mismatch.",
+  "id": 18
+ },
+ {
+  "text": "If no code has been submitted by message 15, the planner must cut scope to a single plan and send all open questions to the customer in one message.",
+  "id": 19
+ },
+ {
+  "text": "If a task has used 6 team messages without a code submission, the worker must submit the smallest working version immediately, and the approver must reply within one message.",
+  "id": 20
+ },
+ {
+  "text": "Before approving or planning, check every doctest expected value by hand arithmetic against the stated units.",
+  "id": 21
+ },
+ {
+  "text": "Before approving, the approver must check every example whose result depends on a calendar rule (weekends, holidays) against the plan's stated calendar definition and run each such example's exact call.",
+  "id": 22
+ },
+ {
+  "text": "The planner must list every task example with its exact expected output in the plan, and ask the customer before work starts if any example conflicts with a standard definition.",
+  "id": 23
+ },
+ {
+  "text": "Every plan for a task that splits, pads, or handles partial or empty inputs must state the exact output for the partial or empty final case and list it as a required test.",
+  "id": 24
+ },
+ {
+  "text": "Each task gets a hard cap of 12 team messages; if the cap is reached, the planner must report the blocker and ask the customer one question.",
+  "id": 25
+ },
+ {
+  "text": "Before planning any task with calendar or holiday rules, the planner must list the unstated rules and ask the customer to confirm them.",
+  "id": 26
+ },
+ {
+  "text": "Before planning any computed-value task (median, average, rounding), the planner must list unstated edge cases, including even-length lists and return type, and get the customer to confirm them.",
+  "id": 27
+ },
+ {
+  "text": "Any plan for interval, range, or overlap tasks must state the exact call signature and whether touching endpoints merge, and the planner must ask the customer if not given.",
+  "id": 28
+ },
+ {
+  "text": "The planner must list every customer length, format, or truncation limit in the plan, and the approver must run all customer examples before approving code.",
+  "id": 29
+ },
+ {
+  "text": "Before approving, the approver must check submitted code against every example in the task, including truncation or length cases, and reject it if any example fails.",
+  "id": 30
+ },
+ {
+  "text": "Every plan for a task with ordering or ranking must state the tie-break rule explicitly and list at least one tied-input case as a required test.",
+  "id": 31
+ },
+ {
+  "text": "Once code is approved, agents must not resubmit or re-trace it; duplicate memos and resubmissions count toward the 12-message task cap.",
+  "id": 32
+ },
+ {
+  "text": "The planner must ask the customer to confirm ambiguous behavior, such as case sensitivity, and must list the confirmed answer with every example in the plan.",
+  "id": 33
+ },
+ {
+  "text": "Before approving, the approver must run every customer example, including any example reported in a post-delivery incident, and reject code that fails any of them.",
+  "id": 34
+ },
+ {
+  "text": "Before approving, the approver must run every task example's exact call, including any incident example, and confirm each output matches the expected value before approval.",
+  "id": 35
+ },
+ {
+  "text": "Each task gets at most 3 code_submission and change_request rounds; after that the planner escalates to the customer with one batched question.",
+  "id": 36
+ },
+ {
+  "text": "Each task must reach approval or a report within 15 team messages; if it reaches 10 without approval, the planner must re-plan the task and cut its scope.",
+  "id": 37
+ }
+]
