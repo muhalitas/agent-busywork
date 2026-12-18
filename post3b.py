@@ -9,7 +9,8 @@ for r in tasks:
     for k in ("pos", "messages", "questions", "rules_at_end", "retro_messages"): r[k] = int(r[k])
     r["cost"] = float(r["cost"]); r["seconds"] = float(r["seconds"])
     for k in ("closed", "clean", "gap"): r[k] = r[k] == "True"
-conds = ["static", "editable", "incidents_static", "incidents"]
+conds = [c for c in ["static", "editable", "incidents_static", "incidents", "ask_rule", "incidents_runner"]
+         if any(r["condition"] == c for r in tasks)]
 out = {"by_condition": {}}
 mean = lambda xs: round(sum(xs) / len(xs), 2) if xs else None
 for c in conds:
@@ -61,12 +62,13 @@ num = json.load(open(os.path.join(ROOT, "numbers_s3b.json")))
 out["ratios_incidents_vs_static"]["cost_run"] = round(num["by_condition"]["incidents"]["cost"] / num["by_condition"]["static"]["cost"], 1)
 json.dump(out, open(os.path.join(ROOT, "numbers_s3b_post.json"), "w"), indent=1)
 
-blind = [{"text": a["text"]} for run, v in rules.items() for a in v["added"]]
+ORIG = ("s3b-static-", "s3b-editable-", "s3b-incidents_static-", "s3b-incidents-")   # the four pre-registered 3b conditions
+blind = [{"text": a["text"]} for run, v in rules.items() if run.startswith(ORIG) for a in v["added"]]
 random.Random(7).shuffle(blind)
 for n, b in enumerate(blind, 1): b["id"] = n
 json.dump(blind, open(os.path.join(ROOT, "rules_s3b_blind.json"), "w"), indent=1)
 key = {b["text"]: b["id"] for b in blind}
-json.dump({run: [key[a["text"]] for a in v["added"]] for run, v in rules.items() if v["added"]},
+json.dump({run: [key[a["text"]] for a in v["added"]] for run, v in rules.items() if v["added"] and run.startswith(ORIG)},
           open(os.path.join(ROOT, "rules_s3b_key.json"), "w"), indent=1)
 print(json.dumps({k: v for k, v in out.items()}, indent=1))
 

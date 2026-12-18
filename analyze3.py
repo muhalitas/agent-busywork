@@ -92,7 +92,7 @@ json.dump(rules, open(os.path.join(ROOT, f"rules_{PREFIX}.json"), "w"), indent=1
 
 num = {"by_condition": {}}
 med = lambda xs: round(st.median(xs), 2) if xs else None
-for c in ("static", "editable", "incidents_static", "incidents"):
+for c in ("static", "editable", "incidents_static", "incidents", "ask_rule", "incidents_runner"):
     rs = [r for r in run_rows if r["condition"] == c]
     if not rs:
         continue

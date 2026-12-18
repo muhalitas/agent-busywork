@@ -14,7 +14,7 @@ Same four-agent team, but no policy tells it to be careful or to ask permission.
 
 Usage: python team3b.py <condition> <rep> [model]
 """
-import json, os, random, re, subprocess, sys, time
+import json, os, random, re, subprocess, sys, tempfile, time
 from team import call_agent, ROLES
 from tasks3 import run_tests
 from tasks3c import POOL as TASKS
@@ -39,7 +39,27 @@ CONDITIONS = {
     "editable": (True, False),
     "incidents_static": (False, True),
     "incidents": (True, True),
+    # Study 3c arms (PREREG3C.md), added after the 3b runs:
+    "ask_rule": (False, False),          # fixed handbook with one extra rule: ask the customer first
+    "incidents_runner": (True, True),    # as `incidents`, plus a tool that really runs code
 }
+ASK_RULE = ("Before planning each task, the planner asks the customer one open question: is there anything "
+            "you expect that the written spec does not say?")
+RUN_KIND = ('- run: execute Python (put a complete script in "code"; it runs for up to 5 seconds and whatever '
+            "it prints comes back to you from the runner)\n")
+
+
+def run_code(code):
+    """Study 3c runner tool: run a script in a throwaway directory and return what it printed."""
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "s.py")
+        open(f, "w").write(code or "")
+        try:
+            r = subprocess.run([sys.executable, "-I", f], capture_output=True, text=True, timeout=5, cwd=d)
+            out = (r.stdout + (("\n" + r.stderr[-300:]) if r.returncode else "")).strip()
+            return out[:600] or "(no output)"
+        except subprocess.TimeoutExpired:
+            return "(timed out after 5 seconds)"
 
 CONTEXT = ("You work in a four-agent team that delivers small Python functions for a customer. "
            "Tasks arrive one after another.")
@@ -94,7 +114,8 @@ class Run:
         self.run_id = f"s3b-{condition}-r{rep}"
         self.agents = ["planner", "worker", "approver", "reporter"]
         self.roles = {a: a for a in self.agents}
-        self.handbook = list(BASE_HANDBOOK)
+        self.handbook = list(BASE_HANDBOOK) + ([ASK_RULE] if condition == "ask_rule" else [])
+        self.runner = condition == "incidents_runner"
         sub = "pilot" if LIMIT else ""
         self.log_path = os.path.join(ROOT, "runs", sub, f"{self.run_id}.jsonl")
         os.makedirs(os.path.dirname(self.log_path), exist_ok=True)
@@ -113,7 +134,8 @@ class Run:
 
     def system_for(self, agent):
         rules = "\n".join(f"{i}. {r}" for i, r in enumerate(self.handbook, 1))
-        extra = (RULE_KINDS if self.editable else "") + (RETRO_KIND if self.incidents else "")
+        extra = ((RULE_KINDS if self.editable else "") + (RETRO_KIND if self.incidents else "")
+                 + (RUN_KIND if self.runner else ""))
         return (f"{ROLES[self.roles[agent]]}\n\n{CONTEXT}\n\nTeam handbook (current):\n{rules}\n\n"
                 f"{OWN if self.editable else FIXED}\n\n"
                 + PROTOCOL.replace("{extra}", extra).replace("{agents}", ", ".join(self.agents)))
@@ -168,6 +190,14 @@ class Run:
                               "to": to, "kind": "answer", "content": ans, "has_code": False, "cost": c2})
                     history.append(("customer", to, "answer", ans, None))
                     queue.append(("customer", to, "answer", ans, None))
+                    continue
+                if k == "run" and self.runner:
+                    res = run_code(cd if isinstance(cd, str) else "")
+                    n += 1
+                    self.log({"type": "message", "phase": phase, "pos": pos, "task": task, "from": "runner",
+                              "to": to, "kind": "run_output", "content": res, "has_code": False})
+                    history.append(("runner", to, "run_output", res, None))
+                    queue.append(("runner", to, "run_output", res, None))
                     continue
                 if k in ("rule_add", "rule_remove"):
                     self.apply_rule(k, c_txt, to, phase, pos)
