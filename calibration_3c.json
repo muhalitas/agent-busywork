@@ -1,0 +1,73 @@
+{
+ "median": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "wordcount": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "chunk": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "wrap": {
+  "spec_only_clean": 1,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "duration": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "dedupe": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "formatbytes": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "bizday": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "roundprice": {
+  "spec_only_clean": 5,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "slugify": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "flatten": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "csvline": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "merge": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "roman": {
+  "spec_only_clean": 0,
+  "with_note_clean": 5,
+  "n": 5
+ },
+ "_cost": 0.081
+}

@@ -1,0 +1,181 @@
+{
+ "evalexpr": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "numwords": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "justify": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "romanstrict": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "addmonths": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "simplifypath": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "formatbytes": {
+  "runs": 5,
+  "clean": 4,
+  "examples": [
+   {
+    "args": [
+     1048575
+    ],
+    "got": "1.0 MB",
+    "want": "1024.0 KB"
+   }
+  ]
+ },
+ "parseranges": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "compressranges": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "fraction": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "ipv4": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "titlecase": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "halfeven": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "wildcard": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "lru": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "humanize": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "slugify": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "roman": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "merge": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "wordcount": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "balanced": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "duration": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "chunk": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "snake": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "rle": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "dayofyear": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "flatten": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "median": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "version": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "wrap": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "mask": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "dedupe": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "csvline": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "bizday": {
+  "runs": 5,
+  "clean": 5,
+  "examples": []
+ },
+ "_cost": 0.112
+}
