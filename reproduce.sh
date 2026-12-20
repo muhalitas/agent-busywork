@@ -25,4 +25,6 @@ python3 analyze3.py > /dev/null
 python3 analyze3.py --3b > /dev/null
 python3 post3b.py > /dev/null
 python3 charts3.py > /dev/null
+python3 charts_tds.py > /dev/null
+python3 ledger_monitor.py > /dev/null
 echo "done: results*.csv, tasks_s3*.csv, numbers*.json, figures/"

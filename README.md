@@ -32,6 +32,13 @@ Same design with fully specified tasks (`team3.py`, `tasks3.py`, `PREREG3.md`). 
 check in 360 deliveries, so no incident was ever reported; 1 rule was written in 10 editable runs.
 `calibrate3b.py`: 169 of 170 single calls passed. Logs: `runs/s3-*.jsonl`.
 
+## Ledger monitor (added 20 Dec 2026, exploratory)
+
+`ledger_monitor.py` compares a "K rules added, none removed" handbook alarm with the 90-second
+no-task-closed timer on the 40 runs of studies 3a and 3b, and writes `numbers_ledger.json` and
+`figures/fig5_ledger_alarm.png`. K was chosen after looking at these logs. `charts_tds.py` draws
+`figures/fig1_tds_rules_and_overhead.png`. Both run as part of `./reproduce.sh analyze`.
+
 # Studies 1 and 2: prompted bureaucracy, detector vs. timer
 
 

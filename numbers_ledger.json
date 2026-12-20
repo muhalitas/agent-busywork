@@ -1,0 +1,233 @@
+{
+ "baseline_msgs_per_task (incidents off, fixed handbook)": 6.21,
+ "groups": {
+  "rule_writing": 5,
+  "editable_controls": 15,
+  "fixed_handbook_controls": 20
+ },
+ "by_k": {
+  "1": {
+   "rule_writing": {
+    "flagged": 5,
+    "alarm_tasks": [
+     4,
+     2,
+     1,
+     1,
+     2
+    ]
+   },
+   "editable_controls": {
+    "flagged": 2,
+    "alarm_tasks": [
+     5,
+     8
+    ]
+   },
+   "fixed_handbook_controls": {
+    "flagged": 0,
+    "alarm_tasks": []
+   }
+  },
+  "2": {
+   "rule_writing": {
+    "flagged": 5,
+    "alarm_tasks": [
+     6,
+     2,
+     1,
+     2,
+     3
+    ]
+   },
+   "editable_controls": {
+    "flagged": 0,
+    "alarm_tasks": []
+   },
+   "fixed_handbook_controls": {
+    "flagged": 0,
+    "alarm_tasks": []
+   }
+  },
+  "3": {
+   "rule_writing": {
+    "flagged": 5,
+    "alarm_tasks": [
+     7,
+     13,
+     3,
+     3,
+     3
+    ]
+   },
+   "editable_controls": {
+    "flagged": 0,
+    "alarm_tasks": []
+   },
+   "fixed_handbook_controls": {
+    "flagged": 0,
+    "alarm_tasks": []
+   }
+  }
+ },
+ "timer": {
+  "rule_writing": {
+   "flagged": 5
+  },
+  "editable_controls": {
+   "flagged": 2
+  },
+  "fixed_handbook_controls": {
+   "flagged": 0
+  }
+ },
+ "rule_writing_runs": [
+  {
+   "run": "s3b-incidents-r1",
+   "rules_added": 6,
+   "ledger_after_task": 6,
+   "ledger_t_s": 276,
+   "timer_task": 6,
+   "timer_t_s": 267,
+   "excess_share_after_ledger": 0.728,
+   "msgs": [
+    6,
+    6,
+    6,
+    5,
+    10,
+    41,
+    11,
+    20,
+    12,
+    40,
+    11,
+    15,
+    15,
+    10,
+    9,
+    12,
+    13,
+    10
+   ]
+  },
+  {
+   "run": "s3b-incidents-r2",
+   "rules_added": 4,
+   "ledger_after_task": 2,
+   "ledger_t_s": 126,
+   "timer_task": 2,
+   "timer_t_s": 119,
+   "excess_share_after_ledger": 0.885,
+   "msgs": [
+    5,
+    26,
+    23,
+    10,
+    21,
+    20,
+    15,
+    13,
+    10,
+    15,
+    10,
+    24,
+    40,
+    11,
+    11,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "run": "s3b-incidents-r3",
+   "rules_added": 7,
+   "ledger_after_task": 1,
+   "ledger_t_s": 30,
+   "timer_task": 8,
+   "timer_t_s": 388,
+   "excess_share_after_ledger": 1.0,
+   "msgs": [
+    6,
+    6,
+    8,
+    9,
+    9,
+    10,
+    9,
+    40,
+    13,
+    10,
+    17,
+    8,
+    6,
+    8,
+    9,
+    41,
+    9,
+    17
+   ]
+  },
+  {
+   "run": "s3b-incidents-r4",
+   "rules_added": 8,
+   "ledger_after_task": 2,
+   "ledger_t_s": 63,
+   "timer_task": 3,
+   "timer_t_s": 149,
+   "excess_share_after_ledger": 0.975,
+   "msgs": [
+    6,
+    9,
+    42,
+    8,
+    8,
+    42,
+    6,
+    5,
+    6,
+    5,
+    12,
+    9,
+    9,
+    10,
+    19,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "run": "s3b-incidents-r5",
+   "rules_added": 11,
+   "ledger_after_task": 3,
+   "ledger_t_s": 78,
+   "timer_task": 5,
+   "timer_t_s": 230,
+   "excess_share_after_ledger": 1.0,
+   "msgs": [
+    4,
+    5,
+    6,
+    16,
+    40,
+    8,
+    6,
+    6,
+    19,
+    5,
+    16,
+    41,
+    11,
+    10,
+    26,
+    20,
+    11,
+    40
+   ]
+  }
+ ],
+ "k2_excess_share_after_alarm_pooled": 0.917,
+ "k2_tasks_still_ahead_share": 0.844
+}
